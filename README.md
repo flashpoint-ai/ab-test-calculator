@@ -4,6 +4,8 @@
 
 List what you could change: the price, the headline, the offer, who sees it. You get the number of combinations, how many people it would take to test them all, and a designed experiment that covers the same ground with far fewer. It's free, needs no keys, and runs in your browser.
 
+![Three ways to test a made-up offer: 3.13 billion people for every combination, 40,000 one change at a time, 11,650 with a designed experiment](docs/screenshot.png)
+
 Here's a made-up credit card offer: 7 things to change with 5 options each, 8 segments, 5 channels, and 1,000 people per version.
 
 | | Tests | People |
