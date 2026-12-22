@@ -1,5 +1,7 @@
 # A/B Test Calculator
 
+**Live demo:** [ab-test-calculator-pi.vercel.app](https://ab-test-calculator-pi.vercel.app) (made-up offer to start, free, no keys)
+
 **Your offer has more versions than you could ever A/B test. This works out how many, and gives you a short list of tests to run instead.**
 
 List what you could change: the price, the headline, the offer, who sees it. You get the number of combinations, how many people it would take to test them all, and a designed experiment that covers the same ground with far fewer. It's free, needs no keys, and runs in your browser.
